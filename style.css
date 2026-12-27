@@ -18,3 +18,15 @@ li { margin: 6px 0; }
 .kutu { background: rgba(255,255,255,.07); border-radius: 18px; padding: 16px 20px; margin: 20px 0; }
 footer { margin-top: 56px; color: var(--soluk); font-size: 15px; }
 a:focus-visible { outline: 2px solid var(--vurgu); outline-offset: 3px; border-radius: 4px; }
+.rozet { margin: 28px 0 32px; }
+.rozet a { display: inline-block; line-height: 0; }
+.rozet img { height: 52px; width: auto; }
+
+.giris { font-size: 19px; }
+.ekranlar { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 8px 0 12px; }
+.ekranlar img { width: 100%; height: auto; border-radius: 18px; display: block; }
+.okunus { color: var(--vurgu); font-weight: 600; white-space: nowrap; }
+.fiyatlar p { margin: 4px 0; }
+.not { color: var(--soluk); font-size: 15px; }
+.baglantilar { margin-top: 40px; }
+@media (max-width: 480px) { .ekranlar { grid-template-columns: repeat(3, 1fr); gap: 8px; } .ekranlar img { border-radius: 12px; } }
