@@ -4,50 +4,174 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vocaworm: kilit ekranında İngilizce kelime</title>
-<meta name="description" content="Her gün kilit ekranında yeni İngilizce kelimeler: Türkçe okunuşu, anlamı ve örnek cümlesiyle. YDS'de en sık çıkan kelimeler. Widget ücretsiz.">
+<meta name="description" content="Telefonunu her açışında bir İngilizce kelime: kilit ekranında, Türkçe okunuşu ve anlamıyla. Seviyene göre 2.700'den fazla kelime ve YDS seti. Widget ücretsiz.">
+<meta name="theme-color" content="#0e1a16">
 <!-- Safari'nin akıllı uygulama bandı. -->
 <meta name="apple-itunes-app" content="app-id=6845612040">
+<link rel="preload" href="fonts/BricolageGrotesque-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="ana">
+
+<header class="ust">
+  <a class="marka" href="#">Vocaworm</a>
+  <nav aria-label="Sayfa bölümleri">
+    <a href="#nasil">Nasıl çalışır</a>
+    <a href="#yds">YDS</a>
+    <a href="#fiyat">Fiyat</a>
+    <a href="#sss">Sorular</a>
+  </nav>
+  <a class="indir" href="https://apps.apple.com/tr/app/id6845612040">Uygulamayı indir</a>
+</header>
+
 <main>
-<h1>Vocaworm</h1>
-<p class="giris">Telefonunu günde onlarca kez açıyorsun. Vocaworm her açışta bir İngilizce kelime gösterir: kilit ekranında, Türkçe okunuşuyla.</p>
-<p class="rozet"><a href="https://apps.apple.com/tr/app/id6845612040"><img src="app-store-rozet.svg" alt="App Store'dan indirin" width="151" height="40"></a></p>
 
-<div class="ekranlar">
-<img src="img/01-kilit.jpg" alt="Kilit ekranında reluctant kelimesi, okunuşu ri-LAK-tınt ve anlamı isteksiz" width="540" height="1174" loading="lazy">
-<img src="img/02-okunus.jpg" alt="Uygulamada kelime kartı: vurgulu hece işaretli okunuş ve örnek cümle" width="540" height="1174" loading="lazy">
-<img src="img/03-widget.jpg" alt="Ana ekran widget'ında günün kelimesi" width="540" height="1174" loading="lazy">
-</div>
+<section class="kahraman">
+  <div class="kahraman-metin">
+    <h1>Telefonunu her açışında bir İngilizce kelime.</h1>
+    <p class="giris">Kilit ekranında, Türkçe okunuşu ve anlamıyla. Çalışmaya oturmadan, günde birkaç saniyede.</p>
+    <p class="rozet"><a href="https://apps.apple.com/tr/app/id6845612040"><img src="app-store-rozet.svg" alt="App Store'dan indirin" width="151" height="40"></a></p>
+    <p class="kucuk">Widget ücretsiz. iPhone, iOS 17 ve sonrası.</p>
+  </div>
 
-<h2>Okunuşu Türkçe harflerle</h2>
-<p>Kelimenin yanında vurgulu hecesi büyük harfle yazılmış okunuşu durur: <span class="okunus">ri-LAK-tınt</span>. "Nasıl okunuyordu?" diye aramazsın. Dokunursan kelimeyi sesli de dinlersin.</p>
+  <!-- Kodla çizilmiş kilit ekranı: kelimeler sırayla gelir, vurgulu hece limonla dolar. -->
+  <div class="telefon" role="img" aria-label="Kilit ekranında Vocaworm widget'ı: reluctant, okunuşu ri-LAK-tınt, anlamı isteksiz. Kelimeler sırayla değişiyor.">
+    <div class="ekran">
+      <p class="tarih-kilit">Cumartesi 27 Aralık</p>
+      <p class="saat">9:41</p>
+      <div class="kilit-widget">
+        <div class="kelime k1">
+          <p class="k-yazi">reluctant</p>
+          <p class="k-okunus">ri-<span class="hece">LAK</span>-tınt</p>
+          <p class="k-anlam">isteksiz, gönülsüz</p>
+        </div>
+        <div class="kelime k2">
+          <p class="k-yazi">thorough</p>
+          <p class="k-okunus"><span class="hece">THA</span>-rı</p>
+          <p class="k-anlam">titiz, eksiksiz</p>
+        </div>
+        <div class="kelime k3">
+          <p class="k-yazi">deteriorate</p>
+          <p class="k-okunus">di-<span class="hece">Tİ</span>-ri-ı-reyt</p>
+          <p class="k-anlam">kötüleşmek</p>
+        </div>
+      </div>
+      <div class="ekran-alt" aria-hidden="true"><span></span><span></span></div>
+    </div>
+  </div>
+</section>
 
-<h2>Önce sen oku</h2>
-<p>Örnek cümlenin Türkçesi önce bulanıktır: cümleyi kendin okursun, sonra dokunup doğru anlayıp anlamadığını kontrol edersin. Öğrendiğin kelime cümlede renkle işaretlidir, "borrowed" ya da "gave up" gibi çekimli hallerde de.</p>
+<section class="rakamlar" aria-label="Rakamlarla Vocaworm">
+  <p><strong>2.700+</strong> kelime</p>
+  <p><strong>5</strong> seviye, A1'den C1'e</p>
+  <p><strong>19</strong> YDS sınavından seçilmiş set</p>
+  <p><strong>0 TL</strong> widget ve günde 5 kelime</p>
+</section>
 
-<h2>Seviyene göre, 2.700'den fazla kelime</h2>
-<p>Kısa bir kelime testi seviyeni bulur. Başlangıç'tan İleri'ye (A1–C1) beş seviye; her kelimede anlam, tür ve örnek cümle var. Bilmediğin kelimeler birkaç gün sonra yeniden gelir.</p>
+<section class="bolum" id="nasil">
+  <div class="bolum-metin">
+    <h2>Nasıl okunduğunu bir bakışta gör</h2>
+    <p>Kelimenin altında Türkçe harflerle okunuşu yazar, vurgulu hece büyük harfle işaretlidir: <span class="okunus">ri-LAK-tınt</span>. Sözlükte telaffuz aramazsın. Emin olamazsan dokun, kelimeyi sesli dinle.</p>
+  </div>
+  <img class="ekran-goruntusu" src="img/02-okunus.jpg" alt="Uygulamada kelime kartı: vurgulu hecesi işaretli okunuş ve örnek cümle" width="540" height="1174" loading="lazy">
+</section>
 
-<h2>YDS'de en sık çıkan kelimeler</h2>
-<p>YDS seti, 2013–2021 arasındaki 19 YDS sınavında en sık geçen kelimelerden oluşur. En çok sorulanlar önce gelir; kartta kelimenin kaç sınavda çıktığı yazar.</p>
+<section class="bolum ters">
+  <div class="bolum-metin">
+    <h2>Önce sen oku, sonra kontrol et</h2>
+    <p>Örnek cümlenin Türkçesi önce bulanıktır. Cümleyi kendin anlamaya çalışırsın, sonra dokunup doğru anladın mı bakarsın. Öğrendiğin kelime cümlede renkle işaretlidir, "borrowed" ya da "gave up" gibi çekimli hallerinde de.</p>
+  </div>
+  <div class="ornek-kart">
+    <p class="ornek-en">“He was <mark>reluctant</mark> to lend his new car to his younger brother.”</p>
+    <button class="ornek-tr" type="button" aria-expanded="false">
+      <span class="tr-metin">Yeni arabasını küçük kardeşine ödünç vermeye gönülsüzdü.</span>
+      <span class="tr-etiket" aria-hidden="true">Dokun, Türkçesini gör</span>
+    </button>
+  </div>
+</section>
 
-<h2>Ücretsiz ve Pro</h2>
-<p>Widget ücretsizdir: her gün 5 kelime. Pro ile günde 15 kelime, YDS seti, her gün 2 phrasal verb, anlamı gizli kartlar, kendi kelimelerin ve fotoğraflı temalar açılır.</p>
-<div class="kutu fiyatlar">
-<p><strong>Yıllık 999 TL</strong> · 7 gün ücretsiz deneme</p>
-<p>Aylık 149 TL</p>
-<p>Ömür boyu 2.499 TL, tek seferlik</p>
-</div>
-<p class="not">Haftalık abonelik yok. Fiyatlar Türkiye App Store'u içindir.</p>
+<section class="bolum">
+  <div class="bolum-metin">
+    <h2>Seviyene göre gelir, bildiğini tekrar sormaz</h2>
+    <p>Kısa bir kelime testiyle seviyeni bulur, sana Başlangıç'tan İleri'ye kadar uygun kelimeleri getirir. Bildiğini yukarı atarsın, bir daha karşına çıkmaz. Bilmediklerin birkaç gün sonra yeniden gelir.</p>
+  </div>
+  <img class="ekran-goruntusu" src="img/03-widget.jpg" alt="Ana ekran widget'larında günün kelimeleri" width="540" height="1174" loading="lazy">
+</section>
 
-<ul class="baglantilar">
-<li><a href="gizlilik.html">Gizlilik Politikası</a></li>
-<li><a href="kosullar.html">Kullanım Koşulları</a></li>
-</ul>
-<p class="not">Widget temalarındaki fotoğraflar <a href="https://www.pexels.com">Pexels</a> lisansıyla kullanılmıştır: Brett Sayles (Yağmur), Jakob Jin (Kütüphane), Nazlı Gaylan Azili (Kafe).</p>
-<footer>İletişim: <a href="mailto:vocaworm.app@gmail.com">vocaworm.app@gmail.com</a></footer>
+<section class="bolum tek" id="yds">
+  <h2>YDS'ye çalışıyorsan</h2>
+  <p>YDS seti, 2013–2021 arasındaki 19 YDS sınavında en sık geçen 744 kelimeden oluşur ve en çok sorulanlardan başlar. Kartta kelimenin kaç sınavda çıktığı yazar, böylece neyin önemli olduğunu bilirsin. YDS seti Pro ile açılır.</p>
+</section>
+
+<section class="bolum tek" id="fiyat">
+  <h2>Ücretsiz başla</h2>
+  <p>Widget ve günde 5 kelime ücretsizdir, süre sınırı yoktur. Pro ile günde 15 kelime, YDS seti, her gün 2 phrasal verb, anlamı gizli kartlar, haftalık quiz, kendi kelimelerin ve fotoğraflı temalar açılır.</p>
+  <div class="fiyatlar">
+    <div class="fiyat one">
+      <p class="fiyat-ad">Yıllık</p>
+      <p class="fiyat-tutar">999 TL</p>
+      <p class="fiyat-not">7 gün ücretsiz deneme</p>
+    </div>
+    <div class="fiyat">
+      <p class="fiyat-ad">Aylık</p>
+      <p class="fiyat-tutar">149 TL</p>
+      <p class="fiyat-not">İstediğin zaman iptal</p>
+    </div>
+    <div class="fiyat">
+      <p class="fiyat-ad">Ömür boyu</p>
+      <p class="fiyat-tutar">2.499 TL</p>
+      <p class="fiyat-not">Bir kez öde</p>
+    </div>
+  </div>
+  <p class="not">Haftalık abonelik yok. Fiyatlar Türkiye App Store'u içindir.</p>
+</section>
+
+<section class="bolum tek" id="sss">
+  <h2>Sık sorulanlar</h2>
+  <div class="sss">
+    <details>
+      <summary>Ücretsiz mi?</summary>
+      <p>Evet. Widget ve günde 5 kelime ücretsizdir, süre sınırı yoktur. Daha fazla kelime, YDS seti ve diğer özellikler için Pro'ya geçebilirsin.</p>
+    </details>
+    <details>
+      <summary>Widget'ı kilit ekranına nasıl eklerim?</summary>
+      <p>Kilit ekranına basılı tut ve Özelleştir'e dokun. Kilit Ekranı'nı seç, saatin altındaki alana dokun ve listeden Vocaworm'u seç. Uygulama ilk açılışta bunu adım adım gösterir.</p>
+    </details>
+    <details>
+      <summary>İnternet bağlantısı gerekiyor mu?</summary>
+      <p>Hayır. Kelimeler uygulamanın içindedir, internetsiz de çalışır. İnternet varsa kelime listesindeki düzeltmeler arada bir kendiliğinden gelir.</p>
+    </details>
+    <details>
+      <summary>YDS seti nasıl hazırlandı?</summary>
+      <p>2013–2021 arasındaki 19 YDS sınavında hangi kelimenin kaç sınavda geçtiği sayıldı. En sık geçen 744 kelime seçildi. Sınav soruları uygulamada yer almaz, yalnızca kelimeler ve kendi örnek cümlelerimiz vardır.</p>
+    </details>
+    <details>
+      <summary>Hesap açmam gerekiyor mu?</summary>
+      <p>Hayır. Adını ya da e-posta adresini istemeyiz. İlerlemen telefonunda saklanır. Uygulamayı geliştirmek için yalnızca anonim kullanım istatistikleri toplarız. Ayrıntılar <a href="gizlilik.html">Gizlilik Politikası</a>'nda.</p>
+    </details>
+    <details>
+      <summary>Aboneliği nasıl iptal ederim?</summary>
+      <p>iPhone'unda Ayarlar'ı aç, adına ve sonra Abonelikler'e dokun, Vocaworm'u seçip iptal et. Yıllık planı 7 günlük deneme bitmeden en az 24 saat önce iptal edersen ücret alınmaz.</p>
+    </details>
+  </div>
+</section>
+
 </main>
+
+<footer class="alt">
+  <p><a href="gizlilik.html">Gizlilik Politikası</a> <a href="kosullar.html">Kullanım Koşulları</a> <a href="mailto:vocaworm.app@gmail.com">vocaworm.app@gmail.com</a></p>
+  <p class="not">Widget temalarındaki fotoğraflar <a href="https://www.pexels.com">Pexels</a> lisansıyla kullanılmıştır: Brett Sayles (Yağmur), Jakob Jin (Kütüphane), Nazlı Gaylan Azili (Kafe). Başlık yazı tipi Bricolage Grotesque, <a href="fonts/OFL.txt">SIL Open Font License</a>.</p>
+</footer>
+
+<script>
+  // "Önce sen oku": dokununca Türkçe netleşir, tekrar dokununca sislenir; etiket ilk açılıştan sonra kalkar.
+  document.querySelectorAll('.ornek-tr').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var acik = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', String(acik));
+      b.classList.add('ogrenildi');
+    });
+  });
+</script>
 </body>
 </html>
